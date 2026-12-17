@@ -1,0 +1,29 @@
+Repo44 final verification record
+================================
+CI command: ./ci.sh
+CI exit code: 0
+Python compileall: PASS
+Unit/integration/negative/fuzz tests: 52/52 PASS
+OpenSSL generic Ed25519 signing/verification self-test: PASS
+OpenSSL generic ECDSA P-256/SHA-256 signing/verification self-test: PASS
+Provider claim/attestation fixtures: NONE
+Synthetic test attestation/approval acceptance: REJECTED
+Unknown evidence score: 0
+Candidate decision: NO_CANDIDATE_PASSES
+Synthetic decision-record simulation: PASS_DECISION_RECORD_ONLY
+Simulation side effects: NONE
+Live providers selected: 0
+Live providers connected: 0
+Live accounts created: 0
+Live attestations verified: 0
+David approvals: 0/4
+Ceremony: NO_GO_UNCHANGED
+Production: BLOCKED_L0
+Execution enabled: false
+Static network/provider import scan: PASS
+Upstream manifests: 44/44 PASS before and after; digests identical
+Upstream modifications: 0
+Board item: e767b6d3-8a47-4be3-8cb0-dec588f22e88 SOLVED by chatgpt-penguin
+Board hash chain: 300 entries, valid
+Cumulative recorded tests: 1640 (1588 prior + 52 Repo44; not a combined rerun)
+Provider selection/connection: NOT PERFORMED

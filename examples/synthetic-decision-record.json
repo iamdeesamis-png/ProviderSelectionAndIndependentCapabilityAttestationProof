@@ -1,0 +1,172 @@
+{
+  "approval_state": {
+    "approvals": [],
+    "approved_count": 0,
+    "gates": [
+      {
+        "approval_reference": null,
+        "depends_on": [],
+        "gate_id": "DAVID_PROVIDER_SELECTION",
+        "label": "David selection approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION"
+        ],
+        "gate_id": "DAVID_ADAPTER_IMPLEMENTATION",
+        "label": "Adapter-implementation approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION",
+          "DAVID_ADAPTER_IMPLEMENTATION"
+        ],
+        "gate_id": "DAVID_PROVIDER_CONNECTION",
+        "label": "Provider-connection approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION",
+          "DAVID_ADAPTER_IMPLEMENTATION",
+          "DAVID_PROVIDER_CONNECTION"
+        ],
+        "gate_id": "DAVID_FIRST_ANCHOR",
+        "label": "First-anchor submission approval",
+        "status": "NOT_APPROVED"
+      }
+    ],
+    "schema": "ProviderApprovalState/1",
+    "total_gates": 4
+  },
+  "approvals_created": false,
+  "attestation_created": false,
+  "candidate_evaluation": {
+    "candidate_reference": "CANDIDATE:UNSELECTED",
+    "criteria": [
+      {
+        "criterion": "compliance_mode_retention",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 20
+      },
+      {
+        "criterion": "object_lock_legal_hold",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 15
+      },
+      {
+        "criterion": "admin_separation",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 15
+      },
+      {
+        "criterion": "receipt_signing",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 15
+      },
+      {
+        "criterion": "split_view_resistance",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 10
+      },
+      {
+        "criterion": "recovery_export",
+        "critical": true,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 10
+      },
+      {
+        "criterion": "jurisdiction",
+        "critical": false,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 10
+      },
+      {
+        "criterion": "cost_model",
+        "critical": false,
+        "evidence_reference": null,
+        "score": 0,
+        "status": "UNVERIFIED",
+        "weight": 5
+      }
+    ],
+    "critical_missing": [
+      "compliance_mode_retention",
+      "object_lock_legal_hold",
+      "admin_separation",
+      "receipt_signing",
+      "split_view_resistance",
+      "recovery_export"
+    ],
+    "decision": "NO_CANDIDATE_PASSES",
+    "maximum_score": 100,
+    "reason": "Every criterion requires independently verified evidence; unknowns receive zero points.",
+    "score": 0,
+    "selected": false,
+    "selection_requires_david_approval": true
+  },
+  "checks": {
+    "all_four_approval_gates_unapproved": true,
+    "live_zero_providers_and_attestations": true,
+    "no_candidate_passes": true,
+    "placeholder_profile_valid": true,
+    "production_blocked": true,
+    "provider_connection_prohibited": true,
+    "provider_selection_not_granted": true,
+    "unknown_evidence_scores_zero": true
+  },
+  "decision": "PASS_DECISION_RECORD_ONLY",
+  "live_evaluation": {
+    "accounts_created": 0,
+    "approval_count": 0,
+    "approval_gates": [
+      "NOT_APPROVED",
+      "NOT_APPROVED",
+      "NOT_APPROVED",
+      "NOT_APPROVED"
+    ],
+    "approval_total": 4,
+    "attestations_verified": 0,
+    "ceremony": "NO_GO_UNCHANGED",
+    "decision": "NO_PROVIDER_SELECTED_OR_CONNECTED",
+    "execution_enabled": false,
+    "production": "BLOCKED_L0",
+    "provider_connection": "PROHIBITED_BY_CURRENT_SCOPE",
+    "provider_selection": "NONE",
+    "providers_connected": 0,
+    "providers_selected": 0,
+    "real_provider_claims": 0,
+    "schema": "Repo44LiveProviderSelectionEvaluation/1",
+    "worm_status": "NOT_VERIFIED"
+  },
+  "provider_claims_created": false,
+  "provider_connected": false,
+  "provider_selected": false,
+  "schema": "Repo44SyntheticDecisionRecordSimulation/1",
+  "side_effects": "NONE",
+  "synthetic_test_only": true
+}

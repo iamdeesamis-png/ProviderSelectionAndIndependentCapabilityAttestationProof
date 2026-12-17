@@ -1,0 +1,23 @@
+{
+  "accounts_created": 0,
+  "approval_count": 0,
+  "approval_gates": [
+    "NOT_APPROVED",
+    "NOT_APPROVED",
+    "NOT_APPROVED",
+    "NOT_APPROVED"
+  ],
+  "approval_total": 4,
+  "attestations_verified": 0,
+  "ceremony": "NO_GO_UNCHANGED",
+  "decision": "NO_PROVIDER_SELECTED_OR_CONNECTED",
+  "execution_enabled": false,
+  "production": "BLOCKED_L0",
+  "provider_connection": "PROHIBITED_BY_CURRENT_SCOPE",
+  "provider_selection": "NONE",
+  "providers_connected": 0,
+  "providers_selected": 0,
+  "real_provider_claims": 0,
+  "schema": "Repo44LiveProviderSelectionEvaluation/1",
+  "worm_status": "NOT_VERIFIED"
+}

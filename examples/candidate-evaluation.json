@@ -1,0 +1,83 @@
+{
+  "candidate_reference": "CANDIDATE:UNSELECTED",
+  "criteria": [
+    {
+      "criterion": "compliance_mode_retention",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 20
+    },
+    {
+      "criterion": "object_lock_legal_hold",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 15
+    },
+    {
+      "criterion": "admin_separation",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 15
+    },
+    {
+      "criterion": "receipt_signing",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 15
+    },
+    {
+      "criterion": "split_view_resistance",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 10
+    },
+    {
+      "criterion": "recovery_export",
+      "critical": true,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 10
+    },
+    {
+      "criterion": "jurisdiction",
+      "critical": false,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 10
+    },
+    {
+      "criterion": "cost_model",
+      "critical": false,
+      "evidence_reference": null,
+      "score": 0,
+      "status": "UNVERIFIED",
+      "weight": 5
+    }
+  ],
+  "critical_missing": [
+    "compliance_mode_retention",
+    "object_lock_legal_hold",
+    "admin_separation",
+    "receipt_signing",
+    "split_view_resistance",
+    "recovery_export"
+  ],
+  "decision": "NO_CANDIDATE_PASSES",
+  "maximum_score": 100,
+  "reason": "Every criterion requires independently verified evidence; unknowns receive zero points.",
+  "score": 0,
+  "selected": false,
+  "selection_requires_david_approval": true
+}

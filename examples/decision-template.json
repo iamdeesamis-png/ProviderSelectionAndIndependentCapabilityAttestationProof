@@ -1,0 +1,178 @@
+{
+  "approval_gates": [
+    {
+      "approval_reference": null,
+      "gate_id": "DAVID_PROVIDER_SELECTION",
+      "label": "David selection approval",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "approval_reference": null,
+      "gate_id": "DAVID_ADAPTER_IMPLEMENTATION",
+      "label": "Adapter-implementation approval",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "approval_reference": null,
+      "gate_id": "DAVID_PROVIDER_CONNECTION",
+      "label": "Provider-connection approval",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "approval_reference": null,
+      "gate_id": "DAVID_FIRST_ANCHOR",
+      "label": "First-anchor submission approval",
+      "status": "NOT_APPROVED"
+    }
+  ],
+  "approval_state": {
+    "approvals": [],
+    "approved_count": 0,
+    "gates": [
+      {
+        "approval_reference": null,
+        "depends_on": [],
+        "gate_id": "DAVID_PROVIDER_SELECTION",
+        "label": "David selection approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION"
+        ],
+        "gate_id": "DAVID_ADAPTER_IMPLEMENTATION",
+        "label": "Adapter-implementation approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION",
+          "DAVID_ADAPTER_IMPLEMENTATION"
+        ],
+        "gate_id": "DAVID_PROVIDER_CONNECTION",
+        "label": "Provider-connection approval",
+        "status": "NOT_APPROVED"
+      },
+      {
+        "approval_reference": null,
+        "depends_on": [
+          "DAVID_PROVIDER_SELECTION",
+          "DAVID_ADAPTER_IMPLEMENTATION",
+          "DAVID_PROVIDER_CONNECTION"
+        ],
+        "gate_id": "DAVID_FIRST_ANCHOR",
+        "label": "First-anchor submission approval",
+        "status": "NOT_APPROVED"
+      }
+    ],
+    "schema": "ProviderApprovalState/1",
+    "total_gates": 4
+  },
+  "decision_status": "NOT_DECIDED",
+  "exact_david_approval_wording": {
+    "DAVID_ADAPTER_IMPLEMENTATION": "I, David, separately approve writing the vendor-specific adapter for [CANDIDATE_REFERENCE] under scope [IMPLEMENTATION_SCOPE_DIGEST]. This does not authorize provider connection, account creation, or anchor submission.",
+    "DAVID_FIRST_ANCHOR": "I, David, separately approve submitting exactly anchor [ANCHOR_DIGEST] to [OPAQUE_ACCOUNT_REFERENCE] under retention policy [RETENTION_POLICY_DIGEST]. This is a single-anchor canary only and does not authorize further submissions or production.",
+    "DAVID_PROVIDER_CONNECTION": "I, David, separately approve connecting [CANDIDATE_REFERENCE] account [OPAQUE_ACCOUNT_REFERENCE] with permission scope [PERMISSION_SCOPE_DIGEST]. This does not authorize anchor submission or production use.",
+    "DAVID_PROVIDER_SELECTION": "I, David, approve selecting candidate [CANDIDATE_REFERENCE] for evaluation only, based on decision record [DECISION_RECORD_DIGEST]. This does not authorize adapter implementation, provider connection, account creation, or anchor submission."
+  },
+  "explicit_constraints": {
+    "network": false,
+    "production": false,
+    "provider_connection": false,
+    "provider_selection": false,
+    "real_accounts": false,
+    "real_attestations": false,
+    "spend": false
+  },
+  "owner_decision": {
+    "approver_reference": "OWNER:DAVID",
+    "decision": "NOT_GIVEN",
+    "decision_timestamp": null,
+    "scope_digest": null
+  },
+  "provider_selection": {
+    "account_reference": null,
+    "decision": "NOT_APPROVED",
+    "provider_legal_entity": null,
+    "provider_reference": null
+  },
+  "questions": [
+    {
+      "answer": null,
+      "id": "Q1",
+      "question": "Which provider and exact legal entity/account are being considered?",
+      "required_evidence": "Official provider identity and account-ownership evidence"
+    },
+    {
+      "answer": null,
+      "id": "Q2",
+      "question": "Does the service enforce compliance-mode retention with no privileged shortening or deletion?",
+      "required_evidence": "Authoritative contract, configuration and independent test evidence"
+    },
+    {
+      "answer": null,
+      "id": "Q3",
+      "question": "What object-lock and legal-hold guarantees apply, including expiry and governance?",
+      "required_evidence": "Authoritative retention/object-lock documentation and independent verification"
+    },
+    {
+      "answer": null,
+      "id": "Q4",
+      "question": "Are writer, retention administrator, provider administrator and two auditors operationally independent?",
+      "required_evidence": "Role matrix, distinct operators and recovery-path evidence"
+    },
+    {
+      "answer": null,
+      "id": "Q5",
+      "question": "How are receipts signed, keys pinned, rotated and revoked?",
+      "required_evidence": "Issuer-bound attestation, key fingerprints and revocation/rotation process"
+    },
+    {
+      "answer": null,
+      "id": "Q6",
+      "question": "How are split views, omissions and equivocation detected?",
+      "required_evidence": "Signed head API contract and two-verifier test evidence"
+    },
+    {
+      "answer": null,
+      "id": "Q7",
+      "question": "Can the anchor chain be recovered and exported using provider receipts alone?",
+      "required_evidence": "Complete export format and independently witnessed recovery test"
+    },
+    {
+      "answer": null,
+      "id": "Q8",
+      "question": "Which jurisdiction, region, residency and cross-border rules apply?",
+      "required_evidence": "Contractual and legal evidence reviewed by accountable counsel"
+    },
+    {
+      "answer": null,
+      "id": "Q9",
+      "question": "What is the full cost and exit model?",
+      "required_evidence": "Storage, retention, requests, retrieval, egress, minimums, taxes and termination schedule"
+    },
+    {
+      "answer": null,
+      "id": "Q10",
+      "question": "What evidence gaps remain, and who independently verified each claim?",
+      "required_evidence": "Claim-by-claim Repo43 evidence mapping"
+    }
+  ],
+  "review_checklist": [
+    "Provider identity and account ownership independently established",
+    "All eight evaluation criteria supported by current authoritative evidence",
+    "Repo43 requirement mapping verified claim by claim",
+    "Issuer and signer identity bound to independently pinned trust root",
+    "Attestation freshness, signature, revocation and key status verified",
+    "Administrator separation independently demonstrated",
+    "No single administrator can delete or shorten locked retention",
+    "Two independent auditors verify receipt and head observations",
+    "Split-view and omission controls independently tested",
+    "Receipt-only recovery and export independently tested",
+    "Jurisdiction and complete cost/exit model reviewed",
+    "David's selection, implementation, connection and first-anchor approvals remain separate"
+  ],
+  "schema": "ProviderSelectionDecisionRecord/1"
+}

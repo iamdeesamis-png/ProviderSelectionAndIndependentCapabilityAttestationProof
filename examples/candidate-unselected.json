@@ -1,0 +1,23 @@
+{
+  "schema": "ProviderCandidateProfile/1",
+  "candidate_reference": "CANDIDATE:UNSELECTED",
+  "provider_name": null,
+  "provider_legal_entity": null,
+  "account_reference": null,
+  "status": "UNVERIFIED",
+  "selection_status": "NOT_SELECTED",
+  "criteria": [
+    {"criterion":"compliance_mode_retention","weight":20,"critical":true,"repo43":"compliance_retention","description":"Compliance-mode retention; no privileged shortening or deletion.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"object_lock_legal_hold","weight":15,"critical":true,"repo43":"object_lock_proof","description":"Object-lock and legal-hold guarantees.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"admin_separation","weight":15,"critical":true,"repo43":"admin_separation","description":"Writer, retention admin, provider admin and independent auditors separated.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"receipt_signing","weight":15,"critical":true,"repo43":"signed_receipts","description":"Signed receipts, signer binding, rotation and revocation.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"split_view_resistance","weight":10,"critical":true,"repo43":"signed_head_listing","description":"Signed heads, independent gossip and equivocation detection.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"recovery_export","weight":10,"critical":true,"repo43":"receipt_recovery","description":"Receipt-only recovery and export completeness.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"jurisdiction","weight":10,"critical":false,"repo43":"jurisdiction_and_data_residency","description":"Jurisdiction, region and cross-border transfer evidence.","status":"UNVERIFIED","evidence_reference":null,"score":0},
+    {"criterion":"cost_model","weight":5,"critical":false,"repo43":"cost_and_exit_model","description":"Pricing, retrieval, egress, retention and exit-cost placeholders.","status":"UNVERIFIED","evidence_reference":null,"score":0}
+  ],
+  "jurisdiction":{"status":"UNVERIFIED","region_reference":null,"contract_evidence_reference":null},
+  "cost_model":{"status":"UNVERIFIED","currency":null,"storage_rate":null,"minimum_commitment":null,"retrieval_egress":null,"retention_cost":null,"exit_cost":null},
+  "provider_capability_attestation_reference":null,
+  "notes":"Placeholder only. No provider has been named, selected or connected."
+}

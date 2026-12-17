@@ -1,0 +1,25 @@
+# Repo44 status
+
+- Board key: providerselectionandindependentcapabilityattestationproof-repo44
+- Board item: e767b6d3-8a47-4be3-8cb0-dec588f22e88
+- Board state: SOLVED
+- Claimant/solver: chatgpt-penguin
+- Workspace: ~/work/ProviderSelectionAndIndependentCapabilityAttestationProof
+- Board chain: 300 entries, verified valid.
+- Preflight: 44/44 curated upstream manifests PASS.
+- Postflight: 44/44 PASS; before/after manifest digests identical; upstream modifications 0.
+- Tests: 52/52 PASS; unit, integration, negative and fuzz coverage.
+- CI: PASS; compileall, unit suite, CLI live/simulation/decision-template/candidate evaluation and static network/provider-import scan.
+- Selection matrix: 8 criteria, total weight 100; first 6 critical; jurisdiction and cost model included as unverified placeholders.
+- Candidate profile: UNVERIFIED; NOT_SELECTED; provider name/legal entity/account/attestation reference null; all scores zero.
+- Scoring: no candidate passes on unknown or self-asserted evidence; private verifier-produced evidence object required.
+- Attestation verifier: issuer/signer binding, algorithm, pinned public-key fingerprint, revocation, freshness, claim-set digest, eight Repo43 mappings and signature verification.
+- Crypto tests: generic ephemeral Ed25519 and ECDSA P-256/SHA-256 messages verified with preinstalled OpenSSL; no provider claim or attestation created.
+- Approval gates: David selection, adapter implementation, provider connection and first anchor; 0/4 approved; synthetic approvals rejected; reference reuse/conflation rejected.
+- Decision record: 10 questions, checklist and four distinct exact approval statements.
+- Synthetic simulation: PASS_DECISION_RECORD_ONLY; side effects NONE.
+- Live: providers_selected=0; providers_connected=0; accounts_created=0; attestations_verified=0; approvals=0/4; ceremony=NO_GO_UNCHANGED; production=BLOCKED_L0; execution_enabled=false.
+- Cumulative recorded tests: 1640 (Repo43 baseline 1588 + Repo44 52; not a single combined rerun).
+- No provider selected or connected. No real claims, attestations, accounts, keys, approvals, credentials or PII.
+- No network, signup, install, spend, phone, deployment, execution, release, GitHub, commit, push or publish.
+- Local Git only; 0 commits and 0 remotes.

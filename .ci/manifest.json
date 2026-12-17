@@ -1,0 +1,43 @@
+{
+  "name": "Repo44 provider selection and independent capability attestation proof",
+  "version": 1,
+  "runtime": "Python standard library plus preinstalled OpenSSL CLI",
+  "network": false,
+  "provider_selection": false,
+  "provider_connection": false,
+  "provider_accounts_created": 0,
+  "provider_claims_created": false,
+  "provider_attestations_created": false,
+  "provider_attestations_verified": 0,
+  "owner_approvals_created": false,
+  "approval_gates_approved": 0,
+  "approval_gates_total": 4,
+  "package_install": false,
+  "spend": false,
+  "phone_access": false,
+  "deployment": false,
+  "execution": false,
+  "release": false,
+  "github": false,
+  "git_commits": 0,
+  "git_remotes": 0,
+  "upstream_write": false,
+  "supported_signature_algorithms": ["Ed25519", "ECDSA-P256-SHA256"],
+  "candidate_default": "UNVERIFIED_NOT_SELECTED",
+  "live_baseline": {
+    "providers_selected": 0,
+    "providers_connected": 0,
+    "attestations_verified": 0,
+    "approvals": "0/4",
+    "ceremony": "NO_GO_UNCHANGED",
+    "production": "BLOCKED_L0"
+  },
+  "commands": [
+    "python3 -m compileall -q providerproof tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m providerproof live-evaluate",
+    "python3 -m providerproof simulate",
+    "python3 -m providerproof decision-template",
+    "python3 -m providerproof evaluate-candidate --profile examples/candidate-unselected.json"
+  ]
+}
